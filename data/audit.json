@@ -1,0 +1,376 @@
+{
+  "original_bytes": 115646490,
+  "counts": {
+    "units": 416,
+    "wardCases": 142,
+    "grammarData": 82,
+    "scienceData": 50,
+    "dialogueData": 123,
+    "aptData": 61
+  },
+  "recorded_clips": 4302,
+  "audio_files": 69,
+  "audio_bytes": 85655169,
+  "max_audio_bytes": 8038701,
+  "invalid_clip_intervals": [],
+  "assets": [
+    {
+      "path": "audio/first-contact-0.mp3",
+      "bytes": 11181,
+      "sha256": "674c89086622e32c1b54de355812860a7dc21c277d34537636369ddcb0ef28a8"
+    },
+    {
+      "path": "audio/first-contact-1.mp3",
+      "bytes": 6861,
+      "sha256": "c3639754aaccaa73ed6fb52ebe0364ba6a349cb6af4a2cc54d54fdaf66995202"
+    },
+    {
+      "path": "audio/first-contact-2.mp3",
+      "bytes": 6093,
+      "sha256": "0603e263ffedfebe6f0dd4aa664b4180afce5bbb3d729ecfa71360b368a6470f"
+    },
+    {
+      "path": "audio/first-contact-3.mp3",
+      "bytes": 7053,
+      "sha256": "d54fbf8bbdbc0f2956935de6baed0bfd98a42f358c372be9e2b7b5052b8c8b50"
+    },
+    {
+      "path": "audio/first-contact-4.mp3",
+      "bytes": 7533,
+      "sha256": "88deb47d0205ee6ce9d6a75659fad30bd259810127394277282ca54745c67b9d"
+    },
+    {
+      "path": "assets/mascot.webp",
+      "bytes": 27606,
+      "sha256": "debdb1e81d26c4e6ae62f632c254fe90d7fcee40986f686fbcc5819934bd2089"
+    },
+    {
+      "path": "audio/recorded/batch-00.mp3",
+      "bytes": 4685613,
+      "sha256": "44e9ea2fdbbafb59d2341a08eb67d6b66e782294d5c2fe304ba89f1ed755b6ef"
+    },
+    {
+      "path": "audio/recorded/batch-01.mp3",
+      "bytes": 5260461,
+      "sha256": "ab2d48c003cc2f4cecc779869341f000fcb1cfb045c216c3e8a1183f1b692d89"
+    },
+    {
+      "path": "audio/recorded/batch-02.mp3",
+      "bytes": 5978157,
+      "sha256": "eea1b309bd504fb78d6f00d656a09036e3b40bb3d8e0b1a2dc6fbac2c2aec958"
+    },
+    {
+      "path": "audio/recorded/batch-03.mp3",
+      "bytes": 5586285,
+      "sha256": "3e50c693b6881b117bce6dc52757521c37891c6ac504a3551e9f2ca87f5558d0"
+    },
+    {
+      "path": "audio/recorded/batch-04.mp3",
+      "bytes": 6353325,
+      "sha256": "7160254532853d0c1674f6959b3453c1ce20c8d35cb6cf8ef8b76c3837b6da28"
+    },
+    {
+      "path": "audio/recorded/batch-05.mp3",
+      "bytes": 6537069,
+      "sha256": "9e04f250f646f3417a4f2167a477e57f75cc06878e05bfac1add5fd67f6cd6a2"
+    },
+    {
+      "path": "audio/recorded/batch-06.mp3",
+      "bytes": 5950317,
+      "sha256": "42c591f1849225f370aef78826677a160991e8c44161e6a4e226d50de3914902"
+    },
+    {
+      "path": "audio/recorded/batch-07.mp3",
+      "bytes": 6292269,
+      "sha256": "79321cc39d69539a1feefab194811ecf4b873d1e63c17eee78333cf263635e3f"
+    },
+    {
+      "path": "audio/recorded/batch-08.mp3",
+      "bytes": 5750061,
+      "sha256": "9702ac94d4270034931cac475e34fd796d00ecdd68f138b5e49f3eca694346a1"
+    },
+    {
+      "path": "audio/recorded/batch-09.mp3",
+      "bytes": 4764525,
+      "sha256": "500466cf4981b4e3b3b4f071e14c906c32900ac959e1dbd42d1773ef619f4135"
+    },
+    {
+      "path": "audio/recorded/batch-10.mp3",
+      "bytes": 4810605,
+      "sha256": "a772dc4a1ebaaaa506e368216ae7c791f78c66f41fea327289a5dcfeec00d568"
+    },
+    {
+      "path": "audio/recorded/batch-11.mp3",
+      "bytes": 6923181,
+      "sha256": "afb957c4fc5821e1ae7475b9bf63da245a463214176ee5dc2e792deaf71be80f"
+    },
+    {
+      "path": "audio/recorded/batch-12.mp3",
+      "bytes": 8038701,
+      "sha256": "638a71b78b6ec17104a7f6fe7ec266d6b91410c0d9bd63f53c1eddac93d2dade"
+    },
+    {
+      "path": "audio/recorded/final-00.mp3",
+      "bytes": 226029,
+      "sha256": "330fb123b407a60ea2200a7b2a8aa331b50d239067e56c1eecd083e46e337de2"
+    },
+    {
+      "path": "audio/recorded/final-01.mp3",
+      "bytes": 202221,
+      "sha256": "bd1dfcbc11d3b30b31f6055ee4709e261cc454ab252efddc0f166a84eaa92ff0"
+    },
+    {
+      "path": "audio/recorded/final-02.mp3",
+      "bytes": 76269,
+      "sha256": "06aaf08a216c4a320c7cfb5d5f6bb4d907ea5b55c7ca80c6f3e7a01fb43e263a"
+    },
+    {
+      "path": "audio/recorded/final-03.mp3",
+      "bytes": 19053,
+      "sha256": "1c7a81321b372f74f89d2ad0cad141f43bf543c2e2e0a79e5edb02f76c4d005c"
+    },
+    {
+      "path": "audio/recorded/final-04.mp3",
+      "bytes": 207021,
+      "sha256": "d14c5342185c8a052b4342192d7569771a0e7e4ea867d3113cb38cfd53218d3c"
+    },
+    {
+      "path": "audio/recorded/final-05.mp3",
+      "bytes": 5613,
+      "sha256": "2d7d63ec78a97dd669ff035dffb0b0cdfc4f712e7fa50614ab5f90fbeecc300b"
+    },
+    {
+      "path": "audio/recorded/one-00.mp3",
+      "bytes": 108909,
+      "sha256": "78b57698ae72802b7b9eb9a552a758c21e81997c829d90e0eae8bce12a61a771"
+    },
+    {
+      "path": "audio/recorded/one-01.mp3",
+      "bytes": 5997,
+      "sha256": "23dc4c2a866fdf544c02facf4db82b4d124fbefd5a5fb4470d96f086bfeaf353"
+    },
+    {
+      "path": "audio/recorded/one-02.mp3",
+      "bytes": 6765,
+      "sha256": "f39fa6f5b7215e9eaf178d426e4227ca439ed45b86783f3e65f15b04c865d43d"
+    },
+    {
+      "path": "audio/recorded/one-03.mp3",
+      "bytes": 8109,
+      "sha256": "bf2dd7d87637cb1b8303adbd37e75f5a9b17e8ac8a762ebed89d0d7216113b81"
+    },
+    {
+      "path": "audio/recorded/one-04.mp3",
+      "bytes": 6189,
+      "sha256": "4429613b715a004399ef89e229ed4dac8f12511a46026165879cfe1c7f0e5ff7"
+    },
+    {
+      "path": "audio/recorded/one-05.mp3",
+      "bytes": 10413,
+      "sha256": "73aebf2bb0f8ae40c294b971af97effe0fdfad82e9edd3058fdc7dfce750c949"
+    },
+    {
+      "path": "audio/recorded/one-06.mp3",
+      "bytes": 9453,
+      "sha256": "53e57e9589ec6a6c831f65d4468acc98876adc3fe651968534f3f223c9bf04b5"
+    },
+    {
+      "path": "audio/recorded/one-07.mp3",
+      "bytes": 7533,
+      "sha256": "80da8bb933d08835a38014eedb913861501cd9441bd2b3aa01d40185fead4d8e"
+    },
+    {
+      "path": "audio/recorded/one-08.mp3",
+      "bytes": 9645,
+      "sha256": "ef7f4fff09cac3569502017f2d1ab800e62076266ee038cdeb23d7622bb16782"
+    },
+    {
+      "path": "audio/recorded/one-09.mp3",
+      "bytes": 6189,
+      "sha256": "e3a71e119554b6d5a10806abc77ff9ba4bf58823b77470dc453f52861075993f"
+    },
+    {
+      "path": "audio/recorded/one-10.mp3",
+      "bytes": 7917,
+      "sha256": "de3c4738ae69de148e692fc3aabac682afe645fa4df22069b2b3a43c852f192f"
+    },
+    {
+      "path": "audio/recorded/one-11.mp3",
+      "bytes": 9069,
+      "sha256": "5b4e34ccff97b37f382cc46a8e4b73aae26ba8e49bd061ca92669ffc611ce453"
+    },
+    {
+      "path": "audio/recorded/one-12.mp3",
+      "bytes": 7917,
+      "sha256": "68fad717635100f7055084a6434f4413ff23ccc455fff74edb81972811a8e1f1"
+    },
+    {
+      "path": "audio/recorded/one-13.mp3",
+      "bytes": 10797,
+      "sha256": "55a2e990d04132205e0df98b6ada57945e60f9b22d8ab27e6abe6192254fafe1"
+    },
+    {
+      "path": "audio/recorded/one-14.mp3",
+      "bytes": 8109,
+      "sha256": "607cc63ebc2446a2fb02319f0fe3b317cd1cc7d2fe3476c783de86d6307059a5"
+    },
+    {
+      "path": "audio/recorded/one-15.mp3",
+      "bytes": 5613,
+      "sha256": "6f728fedf01d3a3969bb19d6ea3a0d2a1c9d438306d7d8b848066bb9bfdf6e82"
+    },
+    {
+      "path": "audio/recorded/one-16.mp3",
+      "bytes": 7149,
+      "sha256": "6be3b49562688ee590f50b8c5c3d5c8f85a90b4e6245a1dbbd513be867c903ec"
+    },
+    {
+      "path": "audio/recorded/one-17.mp3",
+      "bytes": 7533,
+      "sha256": "7d1eab887ef6b959202b0aec07b6f23b1d571809b94352846eb8bbbbab13814c"
+    },
+    {
+      "path": "audio/recorded/one-18.mp3",
+      "bytes": 6189,
+      "sha256": "152f14b968ba48f83e04f4ce262f3f3cffa1d44e87526de5f88b96b162204a13"
+    },
+    {
+      "path": "audio/recorded/one-19.mp3",
+      "bytes": 6189,
+      "sha256": "91777e5c6bc4643a9a781afd9cd83c22655ba8638f5e83d530ad7462181b8505"
+    },
+    {
+      "path": "audio/recorded/one-20.mp3",
+      "bytes": 7917,
+      "sha256": "6aa0571adf952195397943095fee54e3d277db7488b3705c1e27f644ac97002a"
+    },
+    {
+      "path": "audio/recorded/one-21.mp3",
+      "bytes": 9453,
+      "sha256": "7022fa64b82ee99d80191cad915792e99764919e6bb785b2e6a0c753be86e1db"
+    },
+    {
+      "path": "audio/recorded/repair-b00.mp3",
+      "bytes": 171309,
+      "sha256": "2a1d97c52f0b0bb344936187256ba007bfd12dd4a4d434fdb5eb04bf1eaa0cd0"
+    },
+    {
+      "path": "audio/recorded/repair-b01.mp3",
+      "bytes": 168813,
+      "sha256": "5b191d8cad40267347502c43bf2e41970bf088c2718be123ad07b52f933b30de"
+    },
+    {
+      "path": "audio/recorded/repair-b02.mp3",
+      "bytes": 207789,
+      "sha256": "369defa6ece1bc29b2e777b6fa6f49b540cc5c502ecd7ef8211f94543417542e"
+    },
+    {
+      "path": "audio/recorded/repair-b03.mp3",
+      "bytes": 204909,
+      "sha256": "406b75208b9b691d6d05ec4a75a15727ca0149572358d06dd4d0051dfc3fdd32"
+    },
+    {
+      "path": "audio/recorded/repair-b04.mp3",
+      "bytes": 235437,
+      "sha256": "d762102ede31662d9ba0163a1d5edcebdb52c821fdef7d64bf9094e2208b9b5e"
+    },
+    {
+      "path": "audio/recorded/repair-b05.mp3",
+      "bytes": 235821,
+      "sha256": "781f45fd94942fe1f52b1ca50c04c57625978bbfae4c9737be747bd1b903207a"
+    },
+    {
+      "path": "audio/recorded/repair-b06.mp3",
+      "bytes": 268653,
+      "sha256": "b824ae2e8d1e0994693e3c95b11564e9ea55dc38c363f6a8cce8176794407982"
+    },
+    {
+      "path": "audio/recorded/repair-b07.mp3",
+      "bytes": 289965,
+      "sha256": "510801b26341262a376a4d37b3c6261e19a7cdb54ba76124d939b55faa1cfe1f"
+    },
+    {
+      "path": "audio/recorded/repair-b08.mp3",
+      "bytes": 290541,
+      "sha256": "bb28e89a4840aa95286508262906e6607d5644903da1880fb0dd1a967f8a011e"
+    },
+    {
+      "path": "audio/recorded/repair-b09.mp3",
+      "bytes": 547245,
+      "sha256": "d5d76f372d8789821b1dd275176f5b5c325061f8d0b0f17ca8ce894dbe633e90"
+    },
+    {
+      "path": "audio/recorded/repair-b10.mp3",
+      "bytes": 420141,
+      "sha256": "e3ce9b48bd80ea01df7a3d9c558f4e74159ec1a2b21f32a68bbde250411f6cf4"
+    },
+    {
+      "path": "audio/recorded/repair-b11.mp3",
+      "bytes": 173037,
+      "sha256": "fea34d6a5f167bac546f79b87e4f80b14e222afb44b7727a5ca4dcd7e5a47f7d"
+    },
+    {
+      "path": "audio/recorded/repair-b12.mp3",
+      "bytes": 414189,
+      "sha256": "4b6b1c999ce1dee4fa7520910fa46542b454acbf6adcdd1482cc0aa58ae7305c"
+    },
+    {
+      "path": "audio/recorded/repair-b13.mp3",
+      "bytes": 605805,
+      "sha256": "115ed4013566f1e95d4fa47c191dadad623c2c6780b69990f5494a2b3f789849"
+    },
+    {
+      "path": "audio/recorded/repair-b14.mp3",
+      "bytes": 387885,
+      "sha256": "36066337580d546a2c6f5bc8a2f7431f58b77435d8ad2fd08b56b0b7f06549ad"
+    },
+    {
+      "path": "audio/recorded/repair-b15.mp3",
+      "bytes": 1117485,
+      "sha256": "e862da4800a2cecaaeceb1dc58c8dd6956df8996460c01d04c7f44cac505fa6f"
+    },
+    {
+      "path": "audio/recorded/repair-c00.mp3",
+      "bytes": 280365,
+      "sha256": "a457a4986d19d24bca59f6dd60adc9eeb4fd138cfb0ab4d010e99fb6529f0c6c"
+    },
+    {
+      "path": "audio/recorded/repair-c01.mp3",
+      "bytes": 185709,
+      "sha256": "0361172ee1d2015ee2eaa12f514f82c3dbebd149b2acc6a80c7830bb427a7701"
+    },
+    {
+      "path": "audio/recorded/repair-c02.mp3",
+      "bytes": 102189,
+      "sha256": "14d57b5f59efe3656ffec887b1e81cbca093c516c6f1c38691213b68c4d2178a"
+    },
+    {
+      "path": "audio/recorded/repair-c03.mp3",
+      "bytes": 292653,
+      "sha256": "4a8dedbe848a7c29a6fc5ccbec7a345d537816f1ab6fc6390d51fa1e1e8f0723"
+    },
+    {
+      "path": "audio/recorded/repair-c04.mp3",
+      "bytes": 684717,
+      "sha256": "f079f2fc1c31585d709dec32e268e8ea552925f977c84841eee66e1746000dfe"
+    },
+    {
+      "path": "audio/recorded/repair-c05.mp3",
+      "bytes": 196845,
+      "sha256": "607c0c231c1a90c08c1a32837c01b7e33c4cf250de86eb5706d3b18e7f1bab4c"
+    },
+    {
+      "path": "audio/recorded/repair-d00.mp3",
+      "bytes": 195117,
+      "sha256": "8bf23f425c13318f05c07f502f0a06b8b013713121df5d179ccc86f379ef2cf7"
+    }
+  ],
+  "checks": [
+    "JavaScript syntax: OK (11 scripts)",
+    "Audio files decoded from source without re-encoding",
+    "ffprobe: all MP3 files readable; clip intervals checked with 0.15 s tolerance",
+    "Chromium: 7 main navigation flows passed with inline test harness and simulated localStorage; no JS errors",
+    "Relative audio path resolution checked",
+    "Direct file and HTTPS navigation blocked by environment; actual audio playback and external script loading not validated"
+  ]
+}

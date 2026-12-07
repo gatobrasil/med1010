@@ -1,1 +1,0 @@
-document.querySelectorAll('#nav button').forEach(b=>{const action=b.onclick;b.onclick=function(e){document.querySelectorAll('#nav button').forEach(other=>other.classList.toggle('active',other===b));return action.call(this,e);};});

@@ -1,1 +1,0 @@
-window.MEDFLUENT_AUDIO_INDEX={"Hello, I am your doctor.": "audio/first-contact-0.mp3", "What is your name?": "audio/first-contact-1.mp3", "How old are you?": "audio/first-contact-2.mp3", "Please take a seat.": "audio/first-contact-3.mp3", "How can I help you?": "audio/first-contact-4.mp3"};
